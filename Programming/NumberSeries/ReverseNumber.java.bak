@@ -1,0 +1,19 @@
+import java.util.Scanner;
+class ReverseNumber 
+{
+	public static void main(String[] args) 
+	{
+		Scanner scan=new Scanner(System.in);
+		System.out.println("Enter the number");
+		int num=scan.nextInt();
+		String rev;
+		int rem;
+		while(num!=0)
+		{
+			rem=num%10;
+			rev=rev+rem;
+			num=num/10;
+		}
+		System.out.println("reverse number "+rev);
+	}
+}
